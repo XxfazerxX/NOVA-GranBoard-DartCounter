@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         NOVA - GranBoard for DartCounter
-// @namespace    https://github.com/Lennart-Jerome/GranBoard-with-Autodarts
+// @namespace    https://github.com/XxfazerxX/NOVA-GranBoard-DartCounter
 // @version      1.0.0
 // @description  GranBoard to DartCounter via Web Bluetooth
 // @author       XxFazerxX (NOVA)
